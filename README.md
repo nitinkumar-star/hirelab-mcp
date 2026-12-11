@@ -31,6 +31,7 @@ file downloads); actions are on only when `MCP_ALLOW_WRITES=true`.
 | create_mandate | open a new job / mandate (agency: client must already be in Clients (CRM); corporate: department required) | Claude confirms the details first |
 | add_candidate | add a new candidate to a mandate | normal |
 | move_candidate_stage | move a candidate's stage | normal |
+| move_candidate_to_mandate | put an existing candidate (same person, CV, profile) on another job: copy (default, carries feedback/comments/tags) or move (copy + old record tagged "Moved to <job>"); never duplicates | Claude confirms candidate + job first |
 | update_candidate | edit candidate fields (CTC, notice, feedback…) | Claude confirms (edits data) |
 | schedule_interview | schedule an interview round | normal |
 | add_tags | tag a candidate | normal |
